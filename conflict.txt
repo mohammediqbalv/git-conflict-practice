@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 pooo mon 
 poovi
+=======
+hellospjspijspjspjpspcjspipsppcp project
+>>>>>>> 0f773013a1ff710593e769621a6e7e7985e3ea53
